@@ -5,22 +5,22 @@ on:
     branches:
       - main
     types:
-      -opened
-      -synchronize
-      -reopened
+      - opened
+      - synchronize
+      - reopened
 jobs:
   python-tests:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout repository
-        uses: actions/Checkout@v4
+        uses: actions/checkout@v4
       - name: Setup python
-        uses: actions?setup-python@v5
+        uses: actions/setup-python@v5
         with:
           python-version: '3.12'
       - name: Install pytest
-        run: pip install pitest
+        run: pip install pytest
       - name: Run python tests
         run: pytest
     
