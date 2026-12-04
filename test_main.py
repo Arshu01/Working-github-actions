@@ -4,4 +4,4 @@ def test_add():
 def test_sub():
     assert sub(20, 10) == 10
 def test_multiply():
-    assert multiply(5, 4) == 100
+    assert multiply(5, 4) == 20
