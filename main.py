@@ -4,3 +4,11 @@ def sub(a,b):
     return a - b
 def multiply(a, b):
     return a * b
+def division(a, b):
+    return a / b 
+def power(a,b):
+    return a**2
+def mod(a,b):
+    if b == 0:
+        raise ValueError("Cannot perform modulo by zero.")
+    return a % b
